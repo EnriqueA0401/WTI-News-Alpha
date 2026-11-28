@@ -1,7 +1,7 @@
 {
  "sources": {
   "cftc_cot": {
-   "last_check_utc": "2026-11-28T15:40:01.289545Z",
+   "last_check_utc": "2026-11-28T18:50:19.608921Z",
    "seen": [
     "2026-10-06",
     "2026-10-06|2026-10-09T19:30:07.543000+00:00",
@@ -15,7 +15,7 @@
    "extra": {}
   },
   "eia_wpsr": {
-   "last_check_utc": "2026-11-28T15:40:00.989149Z",
+   "last_check_utc": "2026-11-28T18:50:19.342803Z",
    "seen": [
     "2026-10-09|2026-10-15T15:12:40+00:00",
     "2026-10-09|2026-10-15T15:12:40+00:00|2026-10-15T16:00:00+00:00",
@@ -29,15 +29,8 @@
    "extra": {}
   },
   "gdelt": {
-   "last_check_utc": "2026-11-28T15:40:00.901870Z",
+   "last_check_utc": "2026-11-28T18:50:19.102182Z",
    "seen": [
-    "20261128051500.mentions.CSV.zip|listed|1a2ad699af389985354c61f566edb829",
-    "20261128051500.mentions.CSV.zip|available",
-    "20261128051500.gkg.csv.zip|listed|f60dbd74f08220ed1d9be4c7e94115e8",
-    "20261128051500.gkg.csv.zip|available",
-    "20261128053000.export.CSV.zip|listed|d6300b2379e5035617c7b108f13045f3",
-    "20261128053000.mentions.CSV.zip|listed|fa3c5cd5b66a5513604d1c58140239d0",
-    "20261128053000.mentions.CSV.zip|available",
     "20261128053000.gkg.csv.zip|listed|1ca6fede1cf7a72571c14c90a2e50f42",
     "20261128053000.gkg.csv.zip|available",
     "20261128044500.export.CSV.zip|available",
@@ -230,11 +223,18 @@
     "20261128154500.mentions.CSV.zip|listed|e5ee31b1a3e25b3809c2c5901282663f",
     "20261128154500.mentions.CSV.zip|available",
     "20261128154500.gkg.csv.zip|listed|5ebcc13a6708fac9ea2c690eef6e4042",
-    "20261128154500.gkg.csv.zip|available"
+    "20261128154500.gkg.csv.zip|available",
+    "gap|20261128154500|20261128190000",
+    "20261128190000.export.CSV.zip|listed|f44a5cd530d3172886ff4657345a802e",
+    "20261128190000.export.CSV.zip|available",
+    "20261128190000.mentions.CSV.zip|listed|49c5112caa9f7850ab24f32075adebdd",
+    "20261128190000.mentions.CSV.zip|available",
+    "20261128190000.gkg.csv.zip|listed|27501d046b4ea1788afcd911414f4d95",
+    "20261128190000.gkg.csv.zip|available"
    ],
    "extra": {
     "pending": {},
-    "last_nominal": "2026-11-28T15:45:00+00:00"
+    "last_nominal": "2026-11-28T19:00:00+00:00"
    }
   }
  }
