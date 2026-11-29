@@ -1,7 +1,7 @@
 {
  "sources": {
   "cftc_cot": {
-   "last_check_utc": "2026-11-29T02:45:01.115163Z",
+   "last_check_utc": "2026-11-29T02:50:01.145160Z",
    "seen": [
     "2026-10-06",
     "2026-10-06|2026-10-09T19:30:07.543000+00:00",
@@ -15,7 +15,7 @@
    "extra": {}
   },
   "eia_wpsr": {
-   "last_check_utc": "2026-11-29T02:45:00.811651Z",
+   "last_check_utc": "2026-11-29T02:50:00.872990Z",
    "seen": [
     "2026-10-09|2026-10-15T15:12:40+00:00",
     "2026-10-09|2026-10-15T15:12:40+00:00|2026-10-15T16:00:00+00:00",
@@ -29,14 +29,8 @@
    "extra": {}
   },
   "gdelt": {
-   "last_check_utc": "2026-11-29T02:45:00.599482Z",
+   "last_check_utc": "2026-11-29T02:50:00.579724Z",
    "seen": [
-    "20261128153000.gkg.csv.zip|available",
-    "20261128154500.export.CSV.zip|listed|9df5ae933b7bd3e5292109c400dfd097",
-    "20261128154500.export.CSV.zip|available",
-    "20261128154500.mentions.CSV.zip|listed|e5ee31b1a3e25b3809c2c5901282663f",
-    "20261128154500.mentions.CSV.zip|available",
-    "20261128154500.gkg.csv.zip|listed|5ebcc13a6708fac9ea2c690eef6e4042",
     "20261128154500.gkg.csv.zip|available",
     "gap|20261128154500|20261128190000",
     "20261128190000.export.CSV.zip|listed|f44a5cd530d3172886ff4657345a802e",
@@ -230,11 +224,17 @@
     "20261129024500.mentions.CSV.zip|listed|497a34c1f4d5742221b26fb5ab435ced",
     "20261129024500.mentions.CSV.zip|available",
     "20261129024500.gkg.csv.zip|listed|98c3a11e462449966b5eea9b777de51b",
-    "20261129024500.gkg.csv.zip|available"
+    "20261129024500.gkg.csv.zip|available",
+    "20261129030000.export.CSV.zip|listed|44017520eb7f29b2d0514ddfd4b16bcd",
+    "20261129030000.export.CSV.zip|available",
+    "20261129030000.mentions.CSV.zip|listed|b7bbc1f8803115fcef4558b9bf034b5a",
+    "20261129030000.mentions.CSV.zip|available",
+    "20261129030000.gkg.csv.zip|listed|76c119e4dd8e64ba66e61ba5282fc8ee",
+    "20261129030000.gkg.csv.zip|available"
    ],
    "extra": {
     "pending": {},
-    "last_nominal": "2026-11-29T02:45:00+00:00"
+    "last_nominal": "2026-11-29T03:00:00+00:00"
    }
   }
  }
