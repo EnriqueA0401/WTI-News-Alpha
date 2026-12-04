@@ -1,7 +1,7 @@
 {
  "sources": {
   "cftc_cot": {
-   "last_check_utc": "2026-12-04T19:50:01.748082Z",
+   "last_check_utc": "2026-12-04T19:55:01.573740Z",
    "seen": [
     "2026-10-06",
     "2026-10-06|2026-10-09T19:30:07.543000+00:00",
@@ -16,7 +16,7 @@
    "extra": {}
   },
   "eia_wpsr": {
-   "last_check_utc": "2026-12-04T19:50:01.481673Z",
+   "last_check_utc": "2026-12-04T19:55:01.375151Z",
    "seen": [
     "2026-10-09|2026-10-15T15:12:40+00:00",
     "2026-10-09|2026-10-15T15:12:40+00:00|2026-10-15T16:00:00+00:00",
@@ -31,13 +31,8 @@
    "extra": {}
   },
   "gdelt": {
-   "last_check_utc": "2026-12-04T19:50:01.218257Z",
+   "last_check_utc": "2026-12-04T19:55:01.115931Z",
    "seen": [
-    "20261204081500.mentions.CSV.zip|available",
-    "20261204081500.gkg.csv.zip|listed|2b85eb8be3b48ea0cb8daba9823d14e7",
-    "20261204081500.export.CSV.zip|available",
-    "20261204074500.export.CSV.zip|available",
-    "20261204080000.export.CSV.zip|available",
     "20261204081500.gkg.csv.zip|available",
     "20261204074500.gkg.csv.zip|available",
     "20261204080000.gkg.csv.zip|available",
@@ -232,14 +227,20 @@
     "20261204194500.export.CSV.zip|available",
     "20261204194500.mentions.CSV.zip|listed|9d7b2364459e9a56755d2c5f03125321",
     "20261204194500.mentions.CSV.zip|available",
-    "20261204194500.gkg.csv.zip|listed|687d67b6fea3d9888b12794017caeb77"
+    "20261204194500.gkg.csv.zip|listed|687d67b6fea3d9888b12794017caeb77",
+    "20261204200000.export.CSV.zip|listed|a9623b427d4143958bf8eb5a1d1f4f5c",
+    "20261204200000.export.CSV.zip|available",
+    "20261204200000.mentions.CSV.zip|listed|68964dfa3d9843f0b48983a38fdd9437",
+    "20261204200000.mentions.CSV.zip|available",
+    "20261204200000.gkg.csv.zip|listed|48827db9c14cde9bd9c10d41b150f086"
    ],
    "extra": {
     "pending": {
      "20261204193000.gkg.csv.zip": "2026-12-04T19:30:00+00:00",
-     "20261204194500.gkg.csv.zip": "2026-12-04T19:45:00+00:00"
+     "20261204194500.gkg.csv.zip": "2026-12-04T19:45:00+00:00",
+     "20261204200000.gkg.csv.zip": "2026-12-04T20:00:00+00:00"
     },
-    "last_nominal": "2026-12-04T19:45:00+00:00"
+    "last_nominal": "2026-12-04T20:00:00+00:00"
    }
   }
  }
