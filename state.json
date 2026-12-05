@@ -1,7 +1,7 @@
 {
  "sources": {
   "cftc_cot": {
-   "last_check_utc": "2026-12-05T18:15:00.957086Z",
+   "last_check_utc": "2026-12-05T18:20:01.247411Z",
    "seen": [
     "2026-10-06",
     "2026-10-06|2026-10-09T19:30:07.543000+00:00",
@@ -17,7 +17,7 @@
    "extra": {}
   },
   "eia_wpsr": {
-   "last_check_utc": "2026-12-05T18:15:00.709584Z",
+   "last_check_utc": "2026-12-05T18:20:01.024183Z",
    "seen": [
     "2026-10-09|2026-10-15T15:12:40+00:00",
     "2026-10-09|2026-10-15T15:12:40+00:00|2026-10-15T16:00:00+00:00",
@@ -32,14 +32,8 @@
    "extra": {}
   },
   "gdelt": {
-   "last_check_utc": "2026-12-05T18:15:00.549031Z",
+   "last_check_utc": "2026-12-05T18:20:00.847820Z",
    "seen": [
-    "20261205034500.gkg.csv.zip|available",
-    "20261205040000.gkg.csv.zip|available",
-    "20261205041500.gkg.csv.zip|available",
-    "20261205044500.export.CSV.zip|listed|79068a79fb115099277d9012c00eda8f",
-    "20261205044500.mentions.CSV.zip|listed|b127f1aced9d2ea3d3acb199e72763c1",
-    "20261205044500.mentions.CSV.zip|available",
     "20261205044500.gkg.csv.zip|listed|286875b42e1a8b7a6652c15fbebe2561",
     "20261205044500.gkg.csv.zip|available",
     "20261205044500.export.CSV.zip|available",
@@ -233,11 +227,17 @@
     "20261205181500.mentions.CSV.zip|listed|f81908d76f6b56926794321f3f517caf",
     "20261205181500.mentions.CSV.zip|available",
     "20261205181500.gkg.csv.zip|listed|fb1b5473439a5628619070c8e903bd6d",
-    "20261205181500.gkg.csv.zip|available"
+    "20261205181500.gkg.csv.zip|available",
+    "20261205183000.export.CSV.zip|listed|e04ff9d6bcd8ec3f8639e9def30050ed",
+    "20261205183000.export.CSV.zip|available",
+    "20261205183000.mentions.CSV.zip|listed|76382ec7cafe64225c58eed851b46f20",
+    "20261205183000.mentions.CSV.zip|available",
+    "20261205183000.gkg.csv.zip|listed|ede4ce209c8b879674d471812fdf2631",
+    "20261205183000.gkg.csv.zip|available"
    ],
    "extra": {
     "pending": {},
-    "last_nominal": "2026-12-05T18:15:00+00:00"
+    "last_nominal": "2026-12-05T18:30:00+00:00"
    }
   }
  }
