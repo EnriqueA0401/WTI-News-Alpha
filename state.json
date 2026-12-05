@@ -1,7 +1,7 @@
 {
  "sources": {
   "cftc_cot": {
-   "last_check_utc": "2026-12-05T20:00:01.736865Z",
+   "last_check_utc": "2026-12-05T20:05:01.287511Z",
    "seen": [
     "2026-10-06",
     "2026-10-06|2026-10-09T19:30:07.543000+00:00",
@@ -17,7 +17,7 @@
    "extra": {}
   },
   "eia_wpsr": {
-   "last_check_utc": "2026-12-05T20:00:01.494982Z",
+   "last_check_utc": "2026-12-05T20:05:01.042936Z",
    "seen": [
     "2026-10-09|2026-10-15T15:12:40+00:00",
     "2026-10-09|2026-10-15T15:12:40+00:00|2026-10-15T16:00:00+00:00",
@@ -32,14 +32,8 @@
    "extra": {}
   },
   "gdelt": {
-   "last_check_utc": "2026-12-05T20:00:01.312543Z",
+   "last_check_utc": "2026-12-05T20:05:00.916308Z",
    "seen": [
-    "20261205073000.export.CSV.zip|available",
-    "20261205074500.export.CSV.zip|available",
-    "20261205083000.export.CSV.zip|listed|cca3b96c352a73967b249e57679b6c30",
-    "20261205083000.mentions.CSV.zip|listed|b8660f799fd834d1b3b04ae3c385d633",
-    "20261205083000.mentions.CSV.zip|available",
-    "20261205083000.gkg.csv.zip|listed|e6b8827e4b5373aafb0c765f82946774",
     "20261205083000.gkg.csv.zip|available",
     "20261205073000.gkg.csv.zip|available",
     "20261205074500.gkg.csv.zip|available",
@@ -233,11 +227,17 @@
     "20261205200000.mentions.CSV.zip|listed|6cdcb14f1d4989cde8afee07bb46a50b",
     "20261205200000.mentions.CSV.zip|available",
     "20261205200000.gkg.csv.zip|listed|bec0e3a0ed3916aa874afd227ef592a5",
-    "20261205200000.gkg.csv.zip|available"
+    "20261205200000.gkg.csv.zip|available",
+    "20261205201500.export.CSV.zip|listed|374e9e64ff619b0cf921ebd55227b669",
+    "20261205201500.export.CSV.zip|available",
+    "20261205201500.mentions.CSV.zip|listed|9b0867e153d3a0bc40439b8e6d136f44",
+    "20261205201500.mentions.CSV.zip|available",
+    "20261205201500.gkg.csv.zip|listed|c2a2866bdace1f9eb6bec0a0e1993252",
+    "20261205201500.gkg.csv.zip|available"
    ],
    "extra": {
     "pending": {},
-    "last_nominal": "2026-12-05T20:00:00+00:00"
+    "last_nominal": "2026-12-05T20:15:00+00:00"
    }
   }
  }
