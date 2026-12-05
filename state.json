@@ -1,7 +1,7 @@
 {
  "sources": {
   "cftc_cot": {
-   "last_check_utc": "2026-12-05T17:15:01.251446Z",
+   "last_check_utc": "2026-12-05T17:20:01.268660Z",
    "seen": [
     "2026-10-06",
     "2026-10-06|2026-10-09T19:30:07.543000+00:00",
@@ -17,7 +17,7 @@
    "extra": {}
   },
   "eia_wpsr": {
-   "last_check_utc": "2026-12-05T17:15:01.009792Z",
+   "last_check_utc": "2026-12-05T17:20:01.025667Z",
    "seen": [
     "2026-10-09|2026-10-15T15:12:40+00:00",
     "2026-10-09|2026-10-15T15:12:40+00:00|2026-10-15T16:00:00+00:00",
@@ -32,14 +32,8 @@
    "extra": {}
   },
   "gdelt": {
-   "last_check_utc": "2026-12-05T17:15:00.865333Z",
+   "last_check_utc": "2026-12-05T17:20:00.785147Z",
    "seen": [
-    "20261205030000.gkg.csv.zip|available",
-    "20261205031500.gkg.csv.zip|available",
-    "20261205034500.export.CSV.zip|listed|fa4f291ca555b406841a25f386755983",
-    "20261205034500.mentions.CSV.zip|listed|9c9f90bd8f6b04b206f88cc90e4c4fec",
-    "20261205034500.mentions.CSV.zip|available",
-    "20261205034500.gkg.csv.zip|listed|49163683861f062bf0059c0e2657f98a",
     "20261205034500.export.CSV.zip|available",
     "20261205030000.export.CSV.zip|available",
     "20261205031500.export.CSV.zip|available",
@@ -233,11 +227,17 @@
     "20261205171500.mentions.CSV.zip|listed|7222c3879ea1f3c4cd94555226e83730",
     "20261205171500.mentions.CSV.zip|available",
     "20261205171500.gkg.csv.zip|listed|a77973abd179e4e016c3d6c9f7cdc1ef",
-    "20261205171500.gkg.csv.zip|available"
+    "20261205171500.gkg.csv.zip|available",
+    "20261205173000.export.CSV.zip|listed|0cb40b779028d554c952f1671efd7e79",
+    "20261205173000.export.CSV.zip|available",
+    "20261205173000.mentions.CSV.zip|listed|4067fe853a79230fd1d20d6b5e666b21",
+    "20261205173000.mentions.CSV.zip|available",
+    "20261205173000.gkg.csv.zip|listed|8adce85418d5060773923030d0432e62",
+    "20261205173000.gkg.csv.zip|available"
    ],
    "extra": {
     "pending": {},
-    "last_nominal": "2026-12-05T17:15:00+00:00"
+    "last_nominal": "2026-12-05T17:30:00+00:00"
    }
   }
  }
