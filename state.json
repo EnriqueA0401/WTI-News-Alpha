@@ -1,7 +1,7 @@
 {
  "sources": {
   "cftc_cot": {
-   "last_check_utc": "2026-12-05T23:30:01.775691Z",
+   "last_check_utc": "2026-12-05T23:35:01.395593Z",
    "seen": [
     "2026-10-06",
     "2026-10-06|2026-10-09T19:30:07.543000+00:00",
@@ -17,7 +17,7 @@
    "extra": {}
   },
   "eia_wpsr": {
-   "last_check_utc": "2026-12-05T23:30:01.436175Z",
+   "last_check_utc": "2026-12-05T23:35:01.084888Z",
    "seen": [
     "2026-10-09|2026-10-15T15:12:40+00:00",
     "2026-10-09|2026-10-15T15:12:40+00:00|2026-10-15T16:00:00+00:00",
@@ -32,14 +32,8 @@
    "extra": {}
   },
   "gdelt": {
-   "last_check_utc": "2026-12-05T23:30:01.341900Z",
+   "last_check_utc": "2026-12-05T23:35:00.871742Z",
    "seen": [
-    "20261205111500.mentions.CSV.zip|available",
-    "20261205111500.gkg.csv.zip|listed|b6147c16e54800f12f8e34b036b4421f",
-    "20261205113000.export.CSV.zip|listed|93cde670bdb59dc4541e8cd43cd6bcc0",
-    "20261205113000.mentions.CSV.zip|listed|82ee99025d79d488899670a1ac6ad0e8",
-    "20261205113000.mentions.CSV.zip|available",
-    "20261205113000.gkg.csv.zip|listed|d7c4810162f86b06d1961461293877ca",
     "20261205113000.gkg.csv.zip|available",
     "20261205104500.gkg.csv.zip|available",
     "20261205110000.gkg.csv.zip|available",
@@ -233,11 +227,17 @@
     "20261205233000.mentions.CSV.zip|listed|cb3f4987d151a8fbd31c6d9094839a91",
     "20261205233000.mentions.CSV.zip|available",
     "20261205233000.gkg.csv.zip|listed|067fd6057d24c7603e9a878749aafb11",
-    "20261205233000.gkg.csv.zip|available"
+    "20261205233000.gkg.csv.zip|available",
+    "20261205234500.export.CSV.zip|listed|c3827fcf1d77e559f7fd020fe660e210",
+    "20261205234500.export.CSV.zip|available",
+    "20261205234500.mentions.CSV.zip|listed|cf38c5044a67cd720702ef0eb95231ec",
+    "20261205234500.mentions.CSV.zip|available",
+    "20261205234500.gkg.csv.zip|listed|7537c5038239b0c227c9f591355c11ae",
+    "20261205234500.gkg.csv.zip|available"
    ],
    "extra": {
     "pending": {},
-    "last_nominal": "2026-12-05T23:30:00+00:00"
+    "last_nominal": "2026-12-05T23:45:00+00:00"
    }
   }
  }
