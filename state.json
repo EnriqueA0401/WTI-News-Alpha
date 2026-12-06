@@ -1,7 +1,7 @@
 {
  "sources": {
   "cftc_cot": {
-   "last_check_utc": "2026-12-06T18:45:01.077838Z",
+   "last_check_utc": "2026-12-06T18:50:00.685158Z",
    "seen": [
     "2026-10-06",
     "2026-10-06|2026-10-09T19:30:07.543000+00:00",
@@ -17,7 +17,7 @@
    "extra": {}
   },
   "eia_wpsr": {
-   "last_check_utc": "2026-12-06T18:45:00.973176Z",
+   "last_check_utc": "2026-12-06T18:50:00.534927Z",
    "seen": [
     "2026-10-09|2026-10-15T15:12:40+00:00",
     "2026-10-09|2026-10-15T15:12:40+00:00|2026-10-15T16:00:00+00:00",
@@ -32,14 +32,8 @@
    "extra": {}
   },
   "gdelt": {
-   "last_check_utc": "2026-12-06T18:45:00.874258Z",
+   "last_check_utc": "2026-12-06T18:50:00.455914Z",
    "seen": [
-    "20261206043000.export.CSV.zip|listed|7d142fbec992e7128657c7de5a148590",
-    "20261206043000.export.CSV.zip|available",
-    "20261206043000.mentions.CSV.zip|listed|bc820b0f7a7475c0139c9644fa857d55",
-    "20261206043000.mentions.CSV.zip|available",
-    "20261206043000.gkg.csv.zip|listed|e6102100e7b91ecf21a1d04c5ffb645f",
-    "20261206043000.gkg.csv.zip|available",
     "20261206044500.export.CSV.zip|listed|488b99bf59a23bf0aa9a991d03681ce0",
     "20261206044500.export.CSV.zip|available",
     "20261206044500.mentions.CSV.zip|listed|961ebd9187e4011734fb844b9d4a94d6",
@@ -233,11 +227,17 @@
     "20261206184500.export.CSV.zip|available",
     "20261206180000.export.CSV.zip|available",
     "20261206181500.export.CSV.zip|available",
-    "20261206183000.export.CSV.zip|available"
+    "20261206183000.export.CSV.zip|available",
+    "20261206190000.export.CSV.zip|listed|bbccd08a872f7ee40497c37c24c2a443",
+    "20261206190000.export.CSV.zip|available",
+    "20261206190000.mentions.CSV.zip|listed|fb3880563913912f40a489bc00bc03a9",
+    "20261206190000.mentions.CSV.zip|available",
+    "20261206190000.gkg.csv.zip|listed|8a3d936089f3a23b7440c65bdb6bf287",
+    "20261206190000.gkg.csv.zip|available"
    ],
    "extra": {
     "pending": {},
-    "last_nominal": "2026-12-06T18:45:00+00:00"
+    "last_nominal": "2026-12-06T19:00:00+00:00"
    }
   }
  }
