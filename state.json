@@ -1,7 +1,7 @@
 {
  "sources": {
   "cftc_cot": {
-   "last_check_utc": "2026-12-08T01:35:01.597339Z",
+   "last_check_utc": "2026-12-08T01:40:01.275730Z",
    "seen": [
     "2026-10-06",
     "2026-10-06|2026-10-09T19:30:07.543000+00:00",
@@ -17,7 +17,7 @@
    "extra": {}
   },
   "eia_wpsr": {
-   "last_check_utc": "2026-12-08T01:35:01.504460Z",
+   "last_check_utc": "2026-12-08T01:40:01.170819Z",
    "seen": [
     "2026-10-09|2026-10-15T15:12:40+00:00",
     "2026-10-09|2026-10-15T15:12:40+00:00|2026-10-15T16:00:00+00:00",
@@ -32,13 +32,8 @@
    "extra": {}
   },
   "gdelt": {
-   "last_check_utc": "2026-12-08T01:35:01.405611Z",
+   "last_check_utc": "2026-12-08T01:40:01.103035Z",
    "seen": [
-    "20261207091500.export.CSV.zip|available",
-    "20261207091500.mentions.CSV.zip|listed|5c5303892bba44688acfc96ed1883508",
-    "20261207091500.mentions.CSV.zip|available",
-    "20261207091500.gkg.csv.zip|listed|bdbe75bdd9aabb106881a28268a556fc",
-    "20261207091500.gkg.csv.zip|available",
     "20261207083000.gkg.csv.zip|available",
     "20261207084500.gkg.csv.zip|available",
     "20261207090000.gkg.csv.zip|available",
@@ -233,13 +228,19 @@
     "20261208003000.gkg.csv.zip|available",
     "20261208004500.gkg.csv.zip|available",
     "20261208010000.gkg.csv.zip|available",
-    "20261208011500.gkg.csv.zip|available"
+    "20261208011500.gkg.csv.zip|available",
+    "20261208014500.export.CSV.zip|listed|0e8e2cc05d83aa493b88682a0b6426ab",
+    "20261208014500.mentions.CSV.zip|listed|f0a01ce81f8da03ccba210dc03d604da",
+    "20261208014500.mentions.CSV.zip|available",
+    "20261208014500.gkg.csv.zip|listed|50d3890bbb4f24ead0aebe97a993bc1e",
+    "20261208014500.gkg.csv.zip|available"
    ],
    "extra": {
     "pending": {
-     "20261208013000.export.CSV.zip": "2026-12-08T01:30:00+00:00"
+     "20261208013000.export.CSV.zip": "2026-12-08T01:30:00+00:00",
+     "20261208014500.export.CSV.zip": "2026-12-08T01:45:00+00:00"
     },
-    "last_nominal": "2026-12-08T01:30:00+00:00"
+    "last_nominal": "2026-12-08T01:45:00+00:00"
    }
   }
  }
