@@ -1,7 +1,7 @@
 {
  "sources": {
   "cftc_cot": {
-   "last_check_utc": "2026-12-08T21:05:01.095934Z",
+   "last_check_utc": "2026-12-08T21:10:01.481005Z",
    "seen": [
     "2026-10-06",
     "2026-10-06|2026-10-09T19:30:07.543000+00:00",
@@ -17,7 +17,7 @@
    "extra": {}
   },
   "eia_wpsr": {
-   "last_check_utc": "2026-12-08T21:05:00.880782Z",
+   "last_check_utc": "2026-12-08T21:10:01.234620Z",
    "seen": [
     "2026-10-09|2026-10-15T15:12:40+00:00",
     "2026-10-09|2026-10-15T15:12:40+00:00|2026-10-15T16:00:00+00:00",
@@ -32,14 +32,8 @@
    "extra": {}
   },
   "gdelt": {
-   "last_check_utc": "2026-12-08T21:05:00.699677Z",
+   "last_check_utc": "2026-12-08T21:10:01.048735Z",
    "seen": [
-    "20261208020000.gkg.csv.zip|listed|8088ddd217d2b6f0a61109d9c37c956b",
-    "20261208021500.export.CSV.zip|listed|50e63f379c67c61b6bb7912842a9657b",
-    "20261208021500.export.CSV.zip|available",
-    "20261208021500.mentions.CSV.zip|listed|e2d8086c6d3c3e61b46de945c707bca0",
-    "20261208021500.mentions.CSV.zip|available",
-    "20261208021500.gkg.csv.zip|listed|d743e16c0985b9aaba360402c5d3eca2",
     "20261208021500.gkg.csv.zip|available",
     "20261208013000.export.CSV.zip|available",
     "20261208014500.export.CSV.zip|available",
@@ -233,11 +227,17 @@
     "20261208210000.mentions.CSV.zip|listed|68a83ab96f1249c3ac1502680745959a",
     "20261208210000.mentions.CSV.zip|available",
     "20261208210000.gkg.csv.zip|listed|03ec3a6684a48cf1e9708d1ea3c8f876",
-    "20261208210000.gkg.csv.zip|available"
+    "20261208210000.gkg.csv.zip|available",
+    "20261208211500.export.CSV.zip|listed|511825ee12f07582d2d7f9f55a368492",
+    "20261208211500.export.CSV.zip|available",
+    "20261208211500.mentions.CSV.zip|listed|1ab02595822e0ed62df0c0339b19a93e",
+    "20261208211500.mentions.CSV.zip|available",
+    "20261208211500.gkg.csv.zip|listed|12e562d9c192566d2827c9b4239bd776",
+    "20261208211500.gkg.csv.zip|available"
    ],
    "extra": {
     "pending": {},
-    "last_nominal": "2026-12-08T21:00:00+00:00"
+    "last_nominal": "2026-12-08T21:15:00+00:00"
    }
   }
  }
