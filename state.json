@@ -1,7 +1,7 @@
 {
  "sources": {
   "cftc_cot": {
-   "last_check_utc": "2026-12-08T21:20:01.333735Z",
+   "last_check_utc": "2026-12-08T21:25:01.001602Z",
    "seen": [
     "2026-10-06",
     "2026-10-06|2026-10-09T19:30:07.543000+00:00",
@@ -17,7 +17,7 @@
    "extra": {}
   },
   "eia_wpsr": {
-   "last_check_utc": "2026-12-08T21:20:01.141793Z",
+   "last_check_utc": "2026-12-08T21:25:00.786989Z",
    "seen": [
     "2026-10-09|2026-10-15T15:12:40+00:00",
     "2026-10-09|2026-10-15T15:12:40+00:00|2026-10-15T16:00:00+00:00",
@@ -32,14 +32,8 @@
    "extra": {}
   },
   "gdelt": {
-   "last_check_utc": "2026-12-08T21:20:00.975426Z",
+   "last_check_utc": "2026-12-08T21:25:00.622521Z",
    "seen": [
-    "20261208021500.gkg.csv.zip|available",
-    "20261208013000.export.CSV.zip|available",
-    "20261208014500.export.CSV.zip|available",
-    "20261208020000.export.CSV.zip|available",
-    "20261208023000.export.CSV.zip|listed|c77e609922d17cc87f002e24cda054e3",
-    "20261208023000.export.CSV.zip|available",
     "20261208023000.mentions.CSV.zip|listed|c7f45cc6335d64aff2496629634432ae",
     "20261208023000.mentions.CSV.zip|available",
     "20261208023000.gkg.csv.zip|listed|c78105ae4a6cc1e6c12ba8fece28279d",
@@ -233,11 +227,17 @@
     "20261208211500.mentions.CSV.zip|listed|1ab02595822e0ed62df0c0339b19a93e",
     "20261208211500.mentions.CSV.zip|available",
     "20261208211500.gkg.csv.zip|listed|12e562d9c192566d2827c9b4239bd776",
-    "20261208211500.gkg.csv.zip|available"
+    "20261208211500.gkg.csv.zip|available",
+    "20261208213000.export.CSV.zip|listed|54ee9623530aab19e48526c57aa641e8",
+    "20261208213000.export.CSV.zip|available",
+    "20261208213000.mentions.CSV.zip|listed|999a8fe3accaf17fe8b0079f4fb2bafb",
+    "20261208213000.mentions.CSV.zip|available",
+    "20261208213000.gkg.csv.zip|listed|8ef68a3299ac01a2aae5dd59964d6211",
+    "20261208213000.gkg.csv.zip|available"
    ],
    "extra": {
     "pending": {},
-    "last_nominal": "2026-12-08T21:15:00+00:00"
+    "last_nominal": "2026-12-08T21:30:00+00:00"
    }
   }
  }
