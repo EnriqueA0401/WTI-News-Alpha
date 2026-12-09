@@ -1,7 +1,7 @@
 {
  "sources": {
   "cftc_cot": {
-   "last_check_utc": "2026-12-09T00:45:01.005626Z",
+   "last_check_utc": "2026-12-09T00:50:00.894074Z",
    "seen": [
     "2026-10-06",
     "2026-10-06|2026-10-09T19:30:07.543000+00:00",
@@ -17,7 +17,7 @@
    "extra": {}
   },
   "eia_wpsr": {
-   "last_check_utc": "2026-12-09T00:45:00.783082Z",
+   "last_check_utc": "2026-12-09T00:50:00.678966Z",
    "seen": [
     "2026-10-09|2026-10-15T15:12:40+00:00",
     "2026-10-09|2026-10-15T15:12:40+00:00|2026-10-15T16:00:00+00:00",
@@ -32,14 +32,8 @@
    "extra": {}
   },
   "gdelt": {
-   "last_check_utc": "2026-12-09T00:45:00.633548Z",
+   "last_check_utc": "2026-12-09T00:50:00.464304Z",
    "seen": [
-    "20261208094500.gkg.csv.zip|listed|2adb0995d5bda455a5817a3433cefb94",
-    "20261208094500.gkg.csv.zip|available",
-    "20261208090000.gkg.csv.zip|available",
-    "20261208090000.mentions.CSV.zip|available",
-    "20261208100000.export.CSV.zip|listed|d10c36d33780d27624df0b6448eddeef",
-    "20261208100000.export.CSV.zip|available",
     "20261208100000.mentions.CSV.zip|listed|fc2be471fad2f1fdac9fda0d1eac98f4",
     "20261208100000.gkg.csv.zip|listed|d3e118c71c61cb25a3b76200fb77db8c",
     "20261208091500.export.CSV.zip|available",
@@ -233,11 +227,17 @@
     "20261209004500.mentions.CSV.zip|listed|863cbc07bf9f4e8fb3f73d86c86b6b35",
     "20261209004500.mentions.CSV.zip|available",
     "20261209004500.gkg.csv.zip|listed|14f1b467a8acbd60b531a3af422a5c99",
-    "20261209004500.gkg.csv.zip|available"
+    "20261209004500.gkg.csv.zip|available",
+    "20261209010000.export.CSV.zip|listed|a862d750bb0a462b3fc75db0a4f453c7",
+    "20261209010000.export.CSV.zip|available",
+    "20261209010000.mentions.CSV.zip|listed|0d916c09ad7f6323e1913fc1a7be1676",
+    "20261209010000.mentions.CSV.zip|available",
+    "20261209010000.gkg.csv.zip|listed|c2e51574d91306fb7712ea46355a1d63",
+    "20261209010000.gkg.csv.zip|available"
    ],
    "extra": {
     "pending": {},
-    "last_nominal": "2026-12-09T00:45:00+00:00"
+    "last_nominal": "2026-12-09T01:00:00+00:00"
    }
   }
  }
