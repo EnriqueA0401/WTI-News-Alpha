@@ -1,7 +1,7 @@
 {
  "sources": {
   "cftc_cot": {
-   "last_check_utc": "2026-12-16T23:45:00.916688Z",
+   "last_check_utc": "2026-12-16T23:50:01.053358Z",
    "seen": [
     "2026-10-06",
     "2026-10-06|2026-10-09T19:30:07.543000+00:00",
@@ -34,13 +34,8 @@
    "extra": {}
   },
   "gdelt": {
-   "last_check_utc": "2026-12-16T23:45:00.501663Z",
+   "last_check_utc": "2026-12-16T23:50:00.736654Z",
    "seen": [
-    "20261216061500.gkg.csv.zip|available",
-    "20261216063000.export.CSV.zip|listed|4e97517ceee3ab9a3d2f3981bb864f1b",
-    "20261216063000.mentions.CSV.zip|listed|2877ea541a1557660889578662aa645c",
-    "20261216063000.mentions.CSV.zip|available",
-    "20261216063000.gkg.csv.zip|listed|0079ed14c1a6ead7570a4c2a2574dd24",
     "20261216063000.gkg.csv.zip|available",
     "20261216063000.export.CSV.zip|available",
     "20261216061500.export.CSV.zip|available",
@@ -235,15 +230,21 @@
     "20261216234500.export.CSV.zip|listed|cc50d2bb11f953ab60d9580d5c1a0112",
     "20261216234500.mentions.CSV.zip|listed|de46a94dc418c363faaf11334a41419f",
     "20261216234500.mentions.CSV.zip|available",
-    "20261216234500.gkg.csv.zip|listed|41b25c305852393ad05655248d679df4"
+    "20261216234500.gkg.csv.zip|listed|41b25c305852393ad05655248d679df4",
+    "20261217000000.export.CSV.zip|listed|97d9a9e0f87c20b3f4ff8872dc8a6faf",
+    "20261217000000.export.CSV.zip|available",
+    "20261217000000.mentions.CSV.zip|listed|a906eb081f42d945b4b84dc9b44e7eb6",
+    "20261217000000.mentions.CSV.zip|available",
+    "20261217000000.gkg.csv.zip|listed|7b4c1079bec64d73d5e565242e188896"
    ],
    "extra": {
     "pending": {
      "20261216233000.gkg.csv.zip": "2026-12-16T23:30:00+00:00",
      "20261216234500.export.CSV.zip": "2026-12-16T23:45:00+00:00",
-     "20261216234500.gkg.csv.zip": "2026-12-16T23:45:00+00:00"
+     "20261216234500.gkg.csv.zip": "2026-12-16T23:45:00+00:00",
+     "20261217000000.gkg.csv.zip": "2026-12-17T00:00:00+00:00"
     },
-    "last_nominal": "2026-12-16T23:45:00+00:00"
+    "last_nominal": "2026-12-17T00:00:00+00:00"
    }
   }
  }
