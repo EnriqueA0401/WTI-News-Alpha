@@ -1,7 +1,7 @@
 {
  "sources": {
   "cftc_cot": {
-   "last_check_utc": "2026-12-21T09:35:00.756782Z",
+   "last_check_utc": "2026-12-21T09:40:00.758916Z",
    "seen": [
     "2026-10-06",
     "2026-10-06|2026-10-09T19:30:07.543000+00:00",
@@ -35,13 +35,8 @@
    "extra": {}
   },
   "gdelt": {
-   "last_check_utc": "2026-12-21T09:35:00.679916Z",
+   "last_check_utc": "2026-12-21T09:40:00.664333Z",
    "seen": [
-    "20261221011500.mentions.CSV.zip|listed|121ec16d060c10b740c3c23c8a3d9a15",
-    "20261221011500.mentions.CSV.zip|available",
-    "20261221011500.gkg.csv.zip|listed|d2fc17611e83629e13fc558657697f13",
-    "20261221011500.gkg.csv.zip|available",
-    "20261221013000.export.CSV.zip|listed|9db70e95bf21cab0ffe1d21c17b57738",
     "20261221013000.export.CSV.zip|available",
     "20261221013000.mentions.CSV.zip|listed|6196595e052d87831fd35fc3cca4484b",
     "20261221013000.mentions.CSV.zip|available",
@@ -236,14 +231,20 @@
     "20261221093000.export.CSV.zip|available",
     "20261221093000.mentions.CSV.zip|listed|fabe56f10604ea57e0ff75728da72743",
     "20261221093000.mentions.CSV.zip|available",
-    "20261221093000.gkg.csv.zip|listed|fd5ed72139081976ad9ff574ba817411"
+    "20261221093000.gkg.csv.zip|listed|fd5ed72139081976ad9ff574ba817411",
+    "20261221094500.export.CSV.zip|listed|7725829013eef9abc58840b72a2ab51f",
+    "20261221094500.mentions.CSV.zip|listed|41ad5ecfb71748b7a84d326a037fc7b1",
+    "20261221094500.mentions.CSV.zip|available",
+    "20261221094500.gkg.csv.zip|listed|ee1d876434119f0090943daac510cfbb",
+    "20261221091500.export.CSV.zip|available"
    ],
    "extra": {
     "pending": {
-     "20261221091500.export.CSV.zip": "2026-12-21T09:15:00+00:00",
-     "20261221093000.gkg.csv.zip": "2026-12-21T09:30:00+00:00"
+     "20261221093000.gkg.csv.zip": "2026-12-21T09:30:00+00:00",
+     "20261221094500.export.CSV.zip": "2026-12-21T09:45:00+00:00",
+     "20261221094500.gkg.csv.zip": "2026-12-21T09:45:00+00:00"
     },
-    "last_nominal": "2026-12-21T09:30:00+00:00"
+    "last_nominal": "2026-12-21T09:45:00+00:00"
    }
   }
  }
