@@ -1,7 +1,7 @@
 {
  "sources": {
   "cftc_cot": {
-   "last_check_utc": "2026-12-21T04:50:01.661379Z",
+   "last_check_utc": "2026-12-21T04:55:01.186492Z",
    "seen": [
     "2026-10-06",
     "2026-10-06|2026-10-09T19:30:07.543000+00:00",
@@ -35,7 +35,7 @@
    "extra": {}
   },
   "gdelt": {
-   "last_check_utc": "2026-12-21T04:50:01.144190Z",
+   "last_check_utc": "2026-12-21T04:55:00.693977Z",
    "seen": [
     "20261220210000.export.CSV.zip|listed|84473a6eab61a85428e6cd161881973c",
     "20261220210000.export.CSV.zip|available",
@@ -239,7 +239,9 @@
     "20261221050000.gkg.csv.zip|available"
    ],
    "extra": {
-    "pending": {},
+    "pending": {
+     "20261221050000.gkg.csv.zip": "2026-12-21T05:00:00+00:00"
+    },
     "last_nominal": "2026-12-21T05:00:00+00:00"
    }
   }
