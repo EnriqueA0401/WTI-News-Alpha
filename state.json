@@ -1,7 +1,7 @@
 {
  "sources": {
   "cftc_cot": {
-   "last_check_utc": "2026-12-23T00:45:01.757089Z",
+   "last_check_utc": "2026-12-23T00:50:01.094452Z",
    "seen": [
     "2026-10-06",
     "2026-10-06|2026-10-09T19:30:07.543000+00:00",
@@ -35,13 +35,8 @@
    "extra": {}
   },
   "gdelt": {
-   "last_check_utc": "2026-12-23T00:45:01.272647Z",
+   "last_check_utc": "2026-12-23T00:50:00.383075Z",
    "seen": [
-    "20261222141500.mentions.CSV.zip|available",
-    "20261222141500.gkg.csv.zip|listed|94e0227e43404bdcfb03d88e66db6d4c",
-    "20261222141500.gkg.csv.zip|available",
-    "gap|20261222141500|20261222164500",
-    "20261222164500.export.CSV.zip|listed|676fba960fe97bb43eb3f63fb14d99c8",
     "20261222164500.mentions.CSV.zip|listed|3c4d23095a6d63b309486cf87a91205d",
     "20261222164500.mentions.CSV.zip|available",
     "20261222164500.gkg.csv.zip|listed|d2f34cc6d0f2f7822283354daf1c4b84",
@@ -236,14 +231,20 @@
     "20261223004500.export.CSV.zip|available",
     "20261223004500.mentions.CSV.zip|listed|3cabf1780a0dc4172220fb91fde06748",
     "20261223004500.mentions.CSV.zip|available",
-    "20261223004500.gkg.csv.zip|listed|bcdc927c0f77d0f391ae8362dba96335"
+    "20261223004500.gkg.csv.zip|listed|bcdc927c0f77d0f391ae8362dba96335",
+    "20261223010000.export.CSV.zip|listed|729cf990d604aebddefc44a6752c60ef",
+    "20261223010000.export.CSV.zip|available",
+    "20261223010000.mentions.CSV.zip|listed|2d5c7d46328a71e0157d4de329563baf",
+    "20261223010000.mentions.CSV.zip|available",
+    "20261223010000.gkg.csv.zip|listed|02c3c2de760880006fdf73e832bd0feb"
    ],
    "extra": {
     "pending": {
      "20261223003000.gkg.csv.zip": "2026-12-23T00:30:00+00:00",
-     "20261223004500.gkg.csv.zip": "2026-12-23T00:45:00+00:00"
+     "20261223004500.gkg.csv.zip": "2026-12-23T00:45:00+00:00",
+     "20261223010000.gkg.csv.zip": "2026-12-23T01:00:00+00:00"
     },
-    "last_nominal": "2026-12-23T00:45:00+00:00"
+    "last_nominal": "2026-12-23T01:00:00+00:00"
    }
   }
  }
