@@ -1,7 +1,7 @@
 {
  "sources": {
   "cftc_cot": {
-   "last_check_utc": "2026-12-24T13:50:01.451962Z",
+   "last_check_utc": "2026-12-24T13:55:01.584874Z",
    "seen": [
     "2026-10-06",
     "2026-10-06|2026-10-09T19:30:07.543000+00:00",
@@ -36,12 +36,8 @@
    "extra": {}
   },
   "gdelt": {
-   "last_check_utc": "2026-12-24T13:50:01.257031Z",
+   "last_check_utc": "2026-12-24T13:55:01.255464Z",
    "seen": [
-    "20261224041500.gkg.csv.zip|listed|51415d44f30e82ceeab625577bbf8818",
-    "20261224043000.export.CSV.zip|listed|42984d04ee15f1381f7b7c56ce2d626f",
-    "20261224043000.export.CSV.zip|available",
-    "20261224043000.mentions.CSV.zip|listed|2b32e5ed0f36d1b14e55f155470e1407",
     "20261224043000.mentions.CSV.zip|available",
     "20261224043000.gkg.csv.zip|listed|aecb92386565c80f87b83470ddfc8c6a",
     "20261224043000.gkg.csv.zip|available",
@@ -237,15 +233,21 @@
     "20261224134500.export.CSV.zip|listed|5c0406e016eaaf119b3dcde60b9ec3d9",
     "20261224134500.mentions.CSV.zip|listed|ab452e435a52fe76a759c5dddd848fac",
     "20261224134500.mentions.CSV.zip|available",
-    "20261224134500.gkg.csv.zip|listed|643962c0bcf17ebe63415a5acf9fb866"
+    "20261224134500.gkg.csv.zip|listed|643962c0bcf17ebe63415a5acf9fb866",
+    "20261224140000.export.CSV.zip|listed|724d4314b97d5a7b206c8629dc0d42bf",
+    "20261224140000.mentions.CSV.zip|listed|4533defc390d02022a8a460bb9c4e329",
+    "20261224140000.mentions.CSV.zip|available",
+    "20261224140000.gkg.csv.zip|listed|ea7fce31f041e4ec86187806dd1d894d"
    ],
    "extra": {
     "pending": {
      "20261224133000.export.CSV.zip": "2026-12-24T13:30:00+00:00",
      "20261224134500.export.CSV.zip": "2026-12-24T13:45:00+00:00",
-     "20261224134500.gkg.csv.zip": "2026-12-24T13:45:00+00:00"
+     "20261224134500.gkg.csv.zip": "2026-12-24T13:45:00+00:00",
+     "20261224140000.export.CSV.zip": "2026-12-24T14:00:00+00:00",
+     "20261224140000.gkg.csv.zip": "2026-12-24T14:00:00+00:00"
     },
-    "last_nominal": "2026-12-24T13:45:00+00:00"
+    "last_nominal": "2026-12-24T14:00:00+00:00"
    }
   }
  }
