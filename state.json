@@ -1,7 +1,7 @@
 {
  "sources": {
   "cftc_cot": {
-   "last_check_utc": "2026-12-25T08:00:01.142692Z",
+   "last_check_utc": "2026-12-25T08:05:01.253608Z",
    "seen": [
     "2026-10-06",
     "2026-10-06|2026-10-09T19:30:07.543000+00:00",
@@ -36,13 +36,8 @@
    "extra": {}
   },
   "gdelt": {
-   "last_check_utc": "2026-12-25T08:00:00.776930Z",
+   "last_check_utc": "2026-12-25T08:05:00.785506Z",
    "seen": [
-    "20261224234500.export.CSV.zip|available",
-    "20261224234500.mentions.CSV.zip|listed|21f3fdecbaf73f1914b1c788fc52bed9",
-    "20261224234500.mentions.CSV.zip|available",
-    "20261224234500.gkg.csv.zip|listed|af895e31753c447345548d790e8a7b86",
-    "20261224234500.gkg.csv.zip|available",
     "20261225000000.export.CSV.zip|listed|30ed50094515ee1c77adc5108f2dc6d3",
     "20261225000000.export.CSV.zip|available",
     "20261225000000.mentions.CSV.zip|listed|5c6be51d44495ec36136e46191478f7f",
@@ -237,15 +232,21 @@
     "20261225080000.export.CSV.zip|available",
     "20261225080000.mentions.CSV.zip|listed|cbe4829ef743a2b44e8a6c679e23bf8c",
     "20261225080000.mentions.CSV.zip|available",
-    "20261225080000.gkg.csv.zip|listed|1c3520d3332c1ea71177d7ff71be2348"
+    "20261225080000.gkg.csv.zip|listed|1c3520d3332c1ea71177d7ff71be2348",
+    "20261225081500.export.CSV.zip|listed|82e375d23c057be5e5efe22210881236",
+    "20261225081500.export.CSV.zip|available",
+    "20261225081500.mentions.CSV.zip|listed|87c0bac73b254bc05c59f9b2448a9bf4",
+    "20261225081500.mentions.CSV.zip|available",
+    "20261225081500.gkg.csv.zip|listed|4303f151d4e414d21153f36227bec7bf"
    ],
    "extra": {
     "pending": {
      "20261225073000.gkg.csv.zip": "2026-12-25T07:30:00+00:00",
      "20261225074500.gkg.csv.zip": "2026-12-25T07:45:00+00:00",
-     "20261225080000.gkg.csv.zip": "2026-12-25T08:00:00+00:00"
+     "20261225080000.gkg.csv.zip": "2026-12-25T08:00:00+00:00",
+     "20261225081500.gkg.csv.zip": "2026-12-25T08:15:00+00:00"
     },
-    "last_nominal": "2026-12-25T08:00:00+00:00"
+    "last_nominal": "2026-12-25T08:15:00+00:00"
    }
   }
  }
